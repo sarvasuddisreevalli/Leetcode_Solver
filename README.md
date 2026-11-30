@@ -116,6 +116,7 @@
 | [1301-number-of-paths-with-max-score](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1301-number-of-paths-with-max-score) |
 | [1340-jump-game-v](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1340-jump-game-v) |
 | [1345-jump-game-iv](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1345-jump-game-iv) |
+| [1357-apply-discount-every-n-orders](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1357-apply-discount-every-n-orders) |
 | [1383-maximum-performance-of-a-team](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1383-maximum-performance-of-a-team) |
 | [1402-reducing-dishes](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1402-reducing-dishes) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -232,6 +233,7 @@
 | [0895-maximum-frequency-stack](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0895-maximum-frequency-stack) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1345-jump-game-iv](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1345-jump-game-iv) |
+| [1357-apply-discount-every-n-orders](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1357-apply-discount-every-n-orders) |
 | [1542-find-longest-awesome-substring](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1542-find-longest-awesome-substring) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -428,6 +430,7 @@
 |  |
 | ------- |
 | [0895-maximum-frequency-stack](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0895-maximum-frequency-stack) |
+| [1357-apply-discount-every-n-orders](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1357-apply-discount-every-n-orders) |
 ## Lexicographically Minimal String Rotation
 |  |
 | ------- |
