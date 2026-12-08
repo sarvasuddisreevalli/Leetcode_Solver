@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/sum-of-decoded-numbers/">4401. Sum of Decoded Numbers</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>.</p>
+<h2><a href="https://leetcode.com/problems/sum-of-decoded-numbers">4401. Sum of Decoded Numbers</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>.</p>
 
 <p>Each <code>nums[i]</code> is an <strong>encoded</strong> integer representing two positive integers <code>x<sub>i</sub></code> and <code>y<sub>i</sub></code>. To decode <code>nums[i]</code>, define:</p>
 
