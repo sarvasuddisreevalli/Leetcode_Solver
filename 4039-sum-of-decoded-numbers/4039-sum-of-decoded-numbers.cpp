@@ -19,10 +19,7 @@ public:
             string s=to_string(nums[i]);
             long long x=stoll(s.substr(0,width))%mod;
             long long y=stoll(s.substr(width));
-            long long p=power(x,y);
-            // if(y%2==0) p=(long long) (pow(x*x,y/2))%mod;
-            // else p=(long long) (pow(x*x,(y-1)/2))%mod*x;
-            sum=(sum%mod+(p%mod))%mod;
+            sum=(sum%mod+(power(x,y)%mod))%mod;
         }
         return sum;
     }
