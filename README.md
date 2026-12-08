@@ -20,6 +20,7 @@
 | [2543-check-if-point-is-reachable](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2543-check-if-point-is-reachable) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
+| [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## String
 |  |
 | ------- |
@@ -139,6 +140,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
 | [3620-network-recovery-pathways](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3620-network-recovery-pathways) |
+| [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## Binary Search
 |  |
 | ------- |
@@ -495,6 +497,7 @@
 |  |
 | ------- |
 | [3614-process-string-with-special-operations-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3614-process-string-with-special-operations-ii) |
+| [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## Topological Sort
 |  |
 | ------- |
