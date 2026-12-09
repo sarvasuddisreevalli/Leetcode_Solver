@@ -46,6 +46,7 @@
 | [1542-find-longest-awesome-substring](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1542-find-longest-awesome-substring) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3614-process-string-with-special-operations-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3614-process-string-with-special-operations-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -133,6 +134,7 @@
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [2256-minimum-average-difference](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2344-minimum-deletions-to-make-array-divisible) |
@@ -241,6 +243,7 @@
 | [1542-find-longest-awesome-substring](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1542-find-longest-awesome-substring) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -518,6 +521,7 @@
 |  |
 | ------- |
 | [1392-longest-happy-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1392-longest-happy-prefix) |
+| [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
 |  |
 | ------- |
