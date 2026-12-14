@@ -419,6 +419,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0765-couples-holding-hands](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0765-couples-holding-hands) |
 ## Union-Find
@@ -584,6 +585,7 @@
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
@@ -591,7 +593,12 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
