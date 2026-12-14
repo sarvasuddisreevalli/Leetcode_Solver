@@ -112,6 +112,7 @@
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0773-sliding-puzzle](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0773-sliding-puzzle) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0980-unique-paths-iii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0980-unique-paths-iii) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1250-check-if-it-is-a-good-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1250-check-if-it-is-a-good-array) |
@@ -169,6 +170,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0493-reverse-pairs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0493-reverse-pairs) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -242,6 +244,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0560-subarray-sum-equals-k) |
 | [0726-number-of-atoms](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0726-number-of-atoms) |
 | [0763-partition-labels](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0763-partition-labels) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0895-maximum-frequency-stack](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0895-maximum-frequency-stack) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1345-jump-game-iv](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1345-jump-game-iv) |
@@ -584,9 +587,11 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 <!---LeetCode Topics End-->
