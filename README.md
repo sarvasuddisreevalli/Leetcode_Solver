@@ -93,6 +93,7 @@
 | [0055-jump-game](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0075-sort-colors) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0119-pascals-triangle-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -166,6 +167,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0493-reverse-pairs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0493-reverse-pairs) |
 ## Dynamic Programming
 |  |
@@ -232,6 +234,7 @@
 | [0037-sudoku-solver](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0140-word-break-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0142-linked-list-cycle-ii) |
@@ -579,9 +582,11 @@
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 <!---LeetCode Topics End-->
