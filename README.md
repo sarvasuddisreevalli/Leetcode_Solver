@@ -307,6 +307,7 @@
 | ------- |
 | [0127-word-ladder](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0301-remove-invalid-parentheses) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0765-couples-holding-hands](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0765-couples-holding-hands) |
 | [0773-sliding-puzzle](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0773-sliding-puzzle) |
 | [1298-maximum-candies-you-can-get-from-boxes](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1298-maximum-candies-you-can-get-from-boxes) |
@@ -409,6 +410,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0765-couples-holding-hands](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0765-couples-holding-hands) |
 ## Union-Find
 |  |
@@ -570,4 +572,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0075-sort-colors) |
+## Tree
+|  |
+| ------- |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
 <!---LeetCode Topics End-->
