@@ -133,6 +133,7 @@
 | [1840-maximum-building-height](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1840-maximum-building-height) |
 | [1901-find-a-peak-element-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1901-find-a-peak-element-ii) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1992-find-all-groups-of-farmland](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
@@ -275,6 +276,7 @@
 | [1289-minimum-falling-path-sum-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1301-number-of-paths-with-max-score](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1301-number-of-paths-with-max-score) |
 | [1901-find-a-peak-element-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1992-find-all-groups-of-farmland) |
 ## Algorithm X
 |  |
 | ------- |
@@ -321,6 +323,7 @@
 | [0773-sliding-puzzle](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0773-sliding-puzzle) |
 | [1298-maximum-candies-you-can-get-from-boxes](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1298-maximum-candies-you-can-get-from-boxes) |
 | [1345-jump-game-iv](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1345-jump-game-iv) |
+| [1992-find-all-groups-of-farmland](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1992-find-all-groups-of-farmland) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -422,6 +425,7 @@
 | [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0765-couples-holding-hands](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0765-couples-holding-hands) |
+| [1992-find-all-groups-of-farmland](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
