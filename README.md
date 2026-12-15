@@ -429,6 +429,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0765-couples-holding-hands](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0765-couples-holding-hands) |
 | [1992-find-all-groups-of-farmland](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1992-find-all-groups-of-farmland) |
@@ -600,6 +601,7 @@
 | [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Binary Tree
@@ -608,9 +610,11 @@
 | [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0230-kth-smallest-element-in-a-bst) |
 <!---LeetCode Topics End-->
