@@ -162,6 +162,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 | [3620-network-recovery-pathways](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3620-network-recovery-pathways) |
 ## Divide and Conquer
 |  |
@@ -220,6 +221,7 @@
 | [1383-maximum-performance-of-a-team](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1383-maximum-performance-of-a-team) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2344-minimum-deletions-to-make-array-divisible) |
+| [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 | [3620-network-recovery-pathways](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3620-network-recovery-pathways) |
 ## Merge Sort
 |  |
@@ -254,6 +256,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
+| [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 ## Backtracking
 |  |
 | ------- |
@@ -384,16 +387,19 @@
 | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0406-queue-reconstruction-by-height) |
 | [0493-reverse-pairs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0493-reverse-pairs) |
+| [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 ## Segment Tree
 |  |
 | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0406-queue-reconstruction-by-height) |
 | [0493-reverse-pairs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0493-reverse-pairs) |
+| [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 ## Ordered Set
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0493-reverse-pairs) |
 | [0895-maximum-frequency-stack](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0895-maximum-frequency-stack) |
+| [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 ## Treap
 |  |
 | ------- |
@@ -431,6 +437,7 @@
 | ------- |
 | [0765-couples-holding-hands](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0765-couples-holding-hands) |
 | [1579-remove-max-number-of-edges-to-keep-graph-fully-traversable](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable) |
+| [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 ## Graph Theory
 |  |
 | ------- |
@@ -456,6 +463,7 @@
 | ------- |
 | [0895-maximum-frequency-stack](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0895-maximum-frequency-stack) |
 | [1357-apply-discount-every-n-orders](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1357-apply-discount-every-n-orders) |
+| [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 ## Lexicographically Minimal String Rotation
 |  |
 | ------- |
