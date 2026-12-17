@@ -147,6 +147,7 @@
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
 | [3620-network-recovery-pathways](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3620-network-recovery-pathways) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## Binary Search
 |  |
@@ -589,6 +590,7 @@
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Quicksort
 |  |
 | ------- |
