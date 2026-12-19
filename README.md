@@ -46,6 +46,7 @@
 | [1542-find-longest-awesome-substring](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1542-find-longest-awesome-substring) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3614-process-string-with-special-operations-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3614-process-string-with-special-operations-ii) |
@@ -133,6 +134,7 @@
 | [1840-maximum-building-height](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1840-maximum-building-height) |
 | [1901-find-a-peak-element-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1901-find-a-peak-element-ii) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2136-earliest-possible-day-of-full-bloom) |
@@ -302,6 +304,7 @@
 | [0143-reorder-list](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0160-intersection-of-two-linked-lists) |
 | [0763-partition-labels](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0763-partition-labels) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3884-first-matching-character-from-both-ends) |
 ## Monotonic Stack
