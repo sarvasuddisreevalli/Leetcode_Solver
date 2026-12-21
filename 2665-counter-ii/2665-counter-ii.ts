@@ -3,6 +3,7 @@ type Counter = {
     decrement: () => number,
     reset: () => number,
 }
+// closure
 function createCounter(init: number): Counter {
     let ini=init;
     return {
