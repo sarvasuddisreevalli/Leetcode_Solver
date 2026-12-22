@@ -49,6 +49,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3614-process-string-with-special-operations-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3614-process-string-with-special-operations-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3884-first-matching-character-from-both-ends) |
@@ -262,6 +263,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
 | [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -361,6 +363,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Database
 |  |
 | ------- |
@@ -431,6 +434,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -523,6 +527,7 @@
 |  |
 | ------- |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bitmask
 |  |
 | ------- |
