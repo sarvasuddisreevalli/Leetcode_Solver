@@ -54,6 +54,7 @@
 | [3614-process-string-with-special-operations-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3614-process-string-with-special-operations-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -313,6 +314,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3983-subsequence-after-one-replacement) |
 ## Monotonic Stack
 |  |
 | ------- |
