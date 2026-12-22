@@ -20,6 +20,7 @@
 | [2543-check-if-point-is-reachable](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2543-check-if-point-is-reachable) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## String
 |  |
@@ -151,6 +152,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
 | [3620-network-recovery-pathways](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3620-network-recovery-pathways) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
@@ -367,6 +369,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Database
 |  |
 | ------- |
@@ -438,6 +441,7 @@
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
