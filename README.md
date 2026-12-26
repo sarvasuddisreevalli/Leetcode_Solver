@@ -155,6 +155,7 @@
 | [3620-network-recovery-pathways](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3620-network-recovery-pathways) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## Binary Search
@@ -269,6 +270,7 @@
 | [2301-match-substring-after-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2301-match-substring-after-replacement) |
 | [2424-longest-uploaded-prefix](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2424-longest-uploaded-prefix) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -444,6 +446,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -545,6 +548,7 @@
 |  |
 | ------- |
 | [3614-process-string-with-special-operations-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3614-process-string-with-special-operations-ii) |
+| [3842-toggle-light-bulbs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3842-toggle-light-bulbs) |
 | [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## Topological Sort
 |  |
