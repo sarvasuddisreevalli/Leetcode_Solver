@@ -21,6 +21,7 @@
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3894-traffic-signal-color) |
 | [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## String
 |  |
@@ -54,6 +55,7 @@
 | [3614-process-string-with-special-operations-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3614-process-string-with-special-operations-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -549,6 +551,7 @@
 | ------- |
 | [3614-process-string-with-special-operations-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3614-process-string-with-special-operations-ii) |
 | [3842-toggle-light-bulbs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3894-traffic-signal-color) |
 | [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## Topological Sort
 |  |
