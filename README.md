@@ -159,6 +159,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4039-sum-of-decoded-numbers](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/4039-sum-of-decoded-numbers) |
 ## Binary Search
 |  |
@@ -403,6 +404,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2256-minimum-average-difference) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Indexed Tree
 |  |
 | ------- |
