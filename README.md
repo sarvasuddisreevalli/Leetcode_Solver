@@ -167,6 +167,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0367-valid-perfect-square) |
 | [0410-split-array-largest-sum](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0493-reverse-pairs) |
@@ -647,4 +648,8 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0230-kth-smallest-element-in-a-bst) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sarvasuddisreevalli/Leetcode_Solver/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
